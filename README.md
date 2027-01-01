@@ -1,5 +1,5 @@
 Ticket #001
-Client name: Abraham Tetteh, Wistech Solutions
+Client name: Abraham Tetteh, Imperior Solutions
 
 Issue description:
 An employee reports that their computer is successfully connected to the office network but cannot access websites on the internet
