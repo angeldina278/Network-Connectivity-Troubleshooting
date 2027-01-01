@@ -1,7 +1,7 @@
-1. Incident Description
+1. Incident Description:
 A user reports that their computer is connected to the office network but cannot access websites.
 
-2. Objective
+2. Objective:
 To investigate the connectivity problem using Windows networking commands.
 
 3. Commands Used
